@@ -7,3 +7,4 @@
 - http://kerberosj.tistory.com/228
 - http://woowabros.github.io/r&d/2017/06/13/apigateway.html
 - http://www.baeldung.com/spring-rest-with-zuul-proxy
+- https://roadmichi.blogspot.kr/2016/01/edge-server-ribbon-api.html
