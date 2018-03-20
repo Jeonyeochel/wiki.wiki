@@ -1,0 +1,9 @@
+#zuul
+## github
+- https://github.com/Netflix/zuul
+
+## 블로그
+- http://chanwookpark.github.io/reactive/netflix/zuul/async/non-blocking/2016/11/21/zuul2-netflixjourney-to-asynchronous-non-blocking-systems/
+- http://kerberosj.tistory.com/228
+- http://woowabros.github.io/r&d/2017/06/13/apigateway.html
+- 
