@@ -1,6 +1,3 @@
-## Spring Initializr
-https://start.spring.io/
-
 ## github
 ### page 생성
 http://thdev.net/644
