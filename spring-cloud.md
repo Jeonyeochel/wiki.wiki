@@ -12,3 +12,9 @@
 - spring rest with zuul proxy : http://www.baeldung.com/spring-rest-with-zuul-proxy
 - Edge server와 Ribbon, 그리고 API 구성 : https://roadmichi.blogspot.kr/2016/01/edge-server-ribbon-api.html
 - [강좌] 다운타임 없는 서비스 구현 패턴 (5) : http://www.comworld.co.kr/news/articleView.html?idxno=49305
+
+# config server
+## github
+
+## 블로그
+- [강좌] 다운타임 없는 서비스 구현 패턴 (2) : http://www.comworld.co.kr/news/articleView.html?idxno=49227
