@@ -11,3 +11,4 @@
 - 배민 API GATEWAY - spring cloud zuul 적용기 : http://woowabros.github.io/r&d/2017/06/13/apigateway.html
 - spring rest with zuul proxy : http://www.baeldung.com/spring-rest-with-zuul-proxy
 - Edge server와 Ribbon, 그리고 API 구성 : https://roadmichi.blogspot.kr/2016/01/edge-server-ribbon-api.html
+- [강좌] 다운타임 없는 서비스 구현 패턴 (5) : http://www.comworld.co.kr/news/articleView.html?idxno=49305
