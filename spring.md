@@ -7,3 +7,6 @@
 
 ## 자원 읽기
 - 자바 스프링 자원 읽기 혹은 경로 알기(JAVA Spring Resources path , rootPath) : http://syaku.tistory.com/342
+
+## spring jdbc 활용팁, sql 관리방안 등
+- Spring JDBC 활용팁, SQL 관리 방안 등 : https://github.com/benelog/spring-jdbc-tips
