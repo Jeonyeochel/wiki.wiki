@@ -5,6 +5,9 @@
 ## spring.io
 - routing and filtering : https://spring.io/guides/gs/routing-and-filtering/
 
+## 사례
+- SK planet Spring Cloud 기반 Micro Services로의 전환 개발 사례 : https://readme.skplanet.com/?p=13782
+
 ## 블로그
 - (**시리즈 물**)고가용 서비스 - Spring Cloud - #3 Smart microproxy - Zuul : http://kerberosj.tistory.com/228
 - Zuul 2 비동기, 논-블록킹 시스템에 대한 넷플릭스 여정 (번역) : http://chanwookpark.github.io/reactive/netflix/zuul/async/non-blocking/2016/11/21/zuul2-netflixjourney-to-asynchronous-non-blocking-systems/
