@@ -6,7 +6,7 @@
 - routing and filtering : https://spring.io/guides/gs/routing-and-filtering/
 
 ## 블로그
-- (시리즈 물)고가용 서비스 - Spring Cloud - #3 Smart microproxy - Zuul : http://kerberosj.tistory.com/228
+- (**시리즈 물**)고가용 서비스 - Spring Cloud - #3 Smart microproxy - Zuul : http://kerberosj.tistory.com/228
 - Zuul 2 비동기, 논-블록킹 시스템에 대한 넷플릭스 여정 (번역) : http://chanwookpark.github.io/reactive/netflix/zuul/async/non-blocking/2016/11/21/zuul2-netflixjourney-to-asynchronous-non-blocking-systems/
 - smart micro proxy zuul : http://kerberosj.tistory.com/228
 - 배민 API GATEWAY - spring cloud zuul 적용기 : http://woowabros.github.io/r&d/2017/06/13/apigateway.html
