@@ -10,3 +10,6 @@
 
 ## spring jdbc 활용팁, sql 관리방안 등
 - Spring JDBC 활용팁, SQL 관리 방안 등 : https://github.com/benelog/spring-jdbc-tips
+
+## session clustering
+- http://wiki.sys4u.co.kr/pages/viewpage.action?pageId=8552454
