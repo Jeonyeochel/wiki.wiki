@@ -7,3 +7,6 @@
 
 ## logback-access 를 이용하여 tomcat 의 HTTP access logs 남기기
 - https://www.lesstif.com/pages/viewpage.action?pageId=19365926
+
+## 로그백 사용법 2
+- How to use logback : https://github.com/sonegy/how-to-use-logback
