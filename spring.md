@@ -13,3 +13,6 @@
 
 ## session clustering
 - http://wiki.sys4u.co.kr/pages/viewpage.action?pageId=8552454
+
+## MyBatis @Mapper 인터페이스는 어떻게 스프링 빈으로 와이어될 수 있을까?
+- http://wiki.sys4u.co.kr/pages/viewpage.action?pageId=7767258
