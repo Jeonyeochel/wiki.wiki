@@ -1,0 +1,1 @@
+https://ultrakain.gitbooks.io/jpa/chapter2/chapter2.5.html
