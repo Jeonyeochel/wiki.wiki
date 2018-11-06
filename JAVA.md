@@ -15,3 +15,7 @@ https://jojoldu.tistory.com/134
 
 ## JDBC
 - Java DriverManager 와 Driver 구현체 간의 deadlock 발견 및 해결 과정 정리 : https://medium.com/@heartsavior/java-drivermanager-%EC%99%80-driver-%EA%B5%AC%ED%98%84%EC%B2%B4-%EA%B0%84%EC%9D%98-deadlock-%EB%B0%9C%EA%B2%AC-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95-%EC%A0%95%EB%A6%AC-db6278cf6bae
+
+
+## java Application의 Locking 처리 문제
+- http://bcho.tistory.com/22
