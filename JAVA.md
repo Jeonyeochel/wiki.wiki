@@ -3,6 +3,10 @@
 ## httpClient
 ### link
 - [HttpClient]HttpClient를 이용해 request 보내기 : http://eddyplusit.tistory.com/m/51
+- timeout
+-- http://jjeong.tistory.com/1236
+-- https://www.baeldung.com/httpclient-timeout
+-- http://kwonnam.pe.kr/wiki/java/apache_http_client
 
 ## Java concurrency
 ### link
