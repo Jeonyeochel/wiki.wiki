@@ -14,3 +14,5 @@
 - 고가용 서비스 : http://kerberosj.tistory.com/227
 - 스프링 클라우드 Config server : http://www.comworld.co.kr/news/articleView.html?idxno=49227
 - 3. 마이크로서비스 개념 적용 : http://kwang23.tistory.com/entry/3-%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%85%90-%EC%A0%81%EC%9A%A9
+- http://woowabros.github.io/experience/2018/04/17/linux-maxuserprocess-openfiles.html
+- http://woowabros.github.io/tools/2017/07/10/java-enum-uses.html
