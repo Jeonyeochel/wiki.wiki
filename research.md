@@ -12,3 +12,4 @@
 - Real-time Service Configuration으로 Consul을 신주소 서비스에 적용한 사례 : http://woowabros.github.io/tools/2018/10/08/location-service-with-rcs.html
 - 신규 포인트 시스템 전환기 #2 - 오픈 준비 단계 : http://woowabros.github.io/experience/2018/10/15/new_point_story_2.html
 - 고가용 서비스 : http://kerberosj.tistory.com/227
+- 스프링 클라우드 Config server : http://www.comworld.co.kr/news/articleView.html?idxno=49227
