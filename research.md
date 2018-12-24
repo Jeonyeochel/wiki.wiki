@@ -8,3 +8,4 @@
 - http://blog.lespinside.com/refactoring-to-react/
 - https://readme.skplanet.com/?p=13933
 - http://woowabros.github.io/experience/2018/10/12/new_point_story_1.html
+- http://yonguri.tistory.com/entry/JavaSpringBoot-Spring-%EC%A7%84%EC%98%81%EC%9D%98-%EC%A3%BC%EC%9A%94-Tech-Trend-1
